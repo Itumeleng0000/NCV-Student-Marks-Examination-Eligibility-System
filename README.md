@@ -60,3 +60,6 @@ Markdown
 
 ### Student Subject Registration
 ![Student Subject Registration](Capture Student Subject Registration.PNG)
+
+### Student Marks Management System
+![Student Marks Management System](Capture Student Marks System.PNG)
