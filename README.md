@@ -57,3 +57,6 @@ Markdown
 
 ### Subject Management
 ![Subject Management](Capture Subject Management.PNG)
+
+### Student Subject Registration
+![Student Subject Registration](Capture Student Subject Registration.PNG)
