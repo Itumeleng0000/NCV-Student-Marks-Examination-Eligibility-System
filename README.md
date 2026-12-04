@@ -54,3 +54,6 @@ Markdown
 
 ### Course Management
 ![Course Management](Capture Course Management.PNG)
+
+### Subject Management
+![Subject Management](Capture Subject Management.PNG)
