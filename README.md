@@ -48,3 +48,7 @@ Markdown
 ## Application Screenshots
 ### Main Dashboard
 ![Main Dashboard](Capture DashBoard.PNG)
+
+Markdown
+###Student Registration 
+![Student Registration](Capture Student Registration.PNG)
