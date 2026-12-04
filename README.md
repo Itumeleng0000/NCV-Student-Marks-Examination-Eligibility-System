@@ -43,3 +43,8 @@ Learning Objectives
 Developer
 -
 *Developed as part of my journey in Software Development, with focus on C# , Backend development and database management.
+Markdown
+
+## Application Screenshots
+### Main Dashboard
+![Main Dashboard](Capture DashBoard.PNG)
