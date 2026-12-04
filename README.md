@@ -63,3 +63,6 @@ Markdown
 
 ### Student Marks Management System
 ![Student Marks Management System](Capture Student Marks System.PNG)
+
+### Student Exam Report
+![Student Exam Report](Capture Student Exam Report.PNG)
