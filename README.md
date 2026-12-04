@@ -51,3 +51,6 @@ Markdown
 
 ### Student Registration 
 ![Student Registration](Capture Student Registration.PNG)
+
+### Course Management
+![Course Management](Capture Course Management.PNG)
